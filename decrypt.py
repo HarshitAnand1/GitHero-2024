@@ -1,4 +1,4 @@
-Encryption = '~H0z5G_'
+Encryption = 'nu%uquB76'
 
 import random
 import string
